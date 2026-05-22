@@ -1,0 +1,11 @@
+[package]
+name = "rust-projects"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.10.1"
+
+[[bin]]
+name = "rust-projects"
+path = "main.rs"
